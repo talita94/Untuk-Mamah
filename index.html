@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Selamat Ulang Tahun Mamah ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="opening" id="opening">
+    <h1>🎂 Selamat Ulang Tahun Mamah 🎂</h1>
+    <p>Hari ini adalah hari spesial untuk wanita terhebat di hidupku 💖</p>
+    <button onclick="startSurprise()">Buka Surprise 🎁</button>
+</div>
+
+<div class="content hidden" id="content">
+    <audio id="music" loop>
+        <source src="assets/music.mp3" type="audio/mp3">
+    </audio>
+
+    <h2>Happy 47th Birthday Mamah 🤍</h2>
+
+    <div id="countdown"></div>
+
+    <div class="letter">
+        <h3>Untuk Mamah Tercinta</h3>
+        <p>
+            Terima kasih sudah menjadi rumah paling nyaman.
+            47 tahun mamah hidup, dan 30 tahun terakhir mamah
+            menghabiskan waktunya untuk berjuang demi anak - anak mamah.
+            Aku mungkin belum bisa membalas semuanya,
+            tapi aku akan selalu berusaha membuat mamah bangga.
+        </p>
+        <button onclick="showLove()">Klik untuk Peluk 🤍</button>
+       <p id="hugText" class="hidden">🤍 Peluk paling hangat untuk mamah 🤍</p>
+
+       <div id="hugAnimation" class="hidden">
+    <div class="hug">
+        🫂💞
+    </div>
+</div>
+
+
+<p id="openLetterBtn" onclick="openEnvelope()">Buka Surat 💌</p>
+
+<!-- Popup Surat -->
+<div class="envelope-wrapper hidden" id="envelopeWrapper">
+    <div class="envelope" id="envelope">
+        <div class="envelope-body"></div>
+        <div class="flap"></div>
+
+        <div class="letter-container">
+            <div class="letter-paper">
+                <button class="close-btn" onclick="closeEnvelope()">✕ Tutup</button>
+                <div class="letter-inner">
+                    <h2>Untuk Mamah Tercinta 🤍</h2>
+    <p><strong>Selamat ulang tahun mamah 🤍</strong></p>
+
+    <p>
+        Hari ini dd nggak bisa peluk Mamah langsung.
+        Nggak bisa cium tangan Mamah sambil bilang “terima kasih”
+        seperti yang seharusnya.
+        Tapi walaupun jarak kita sejauh Indonesia–Taiwan,
+        doa dd selalu paling dekat untuk Mamah.
+    </p>
+    <p>
+        Sudah hampir 8–9 tahun kita nggak tinggal serumah.
+        8–9 tahun dd belajar jadi kuat tanpa pelukan mamah setiap hari.
+        Tapi Mah, satu hal yang nggak pernah berubah:
+        dd selalu merasa punya rumah, karena rumah itu adalah Mamah.
+    </p>
+    <p>
+        Dd tahu Mamah kerja jauh bukan karena ingin pergi,
+        tapi karena mamah pengen dd punya masa depan yang lebih baik.
+        Setiap lelah yang Mamah tahan di negeri orang,
+        setiap rindu yang Mamah pendam,
+        itu semua adalah bentuk cinta yang nggak semua orang bisa lakukan.
+    </p>
+    <p>
+        Kadang dd kangen hal-hal kecil…
+        <br>Suara Mamah bangunin dd pagi-pagi.
+        <br>Masakan sederhana buatan Mamah.
+        <br>Nasihat yang dulu sering dd anggap cerewet,
+        tapi sekarang justru paling dd rindukan.
+    </p>
+    <p>
+        Mah, kalau hari ini dd bisa jadi sedikit lebih dewasa,
+        sedikit lebih kuat,
+        itu karena dd belajar dari perempuan paling hebat
+        yang pernah dd kenal: <strong>Mamahku.</strong>
+    </p>
+    <p>
+        Semoga di usia yang baru ini,
+        Allah jaga Mamah dimanapun mamah berada.
+        Sehat badannya, tenang hatinya,
+        dilapangkan rezekinya,
+        dan dikuatkan setiap langkahnya.
+    </p>
+    <p>
+        Tolong tunggu dd sukses ya, Mah.
+        Nanti gantian dd yang kerja keras dan kerja cerdas,
+        supaya Mamah nggak perlu jauh lagi.
+    </p>
+    <p>
+        Dd mungkin nggak selalu bilang ini,
+        tapi dd sayang Mamah.
+        <br>Sayang bangetttt.
+        <br>Sedalam rindu dd selama ini. 🤍
+    </p>
+    <p><strong>Selamat ulang tahun, Mah.</strong><br>
+    Anakmu selalu mendoakan dari sini.</p>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<audio id="paperSound">
+    <source src="assets/paper.mp3" type="audio/mp3">
+</audio>
+
+
+    <h2 class="gallery-title">
+    Wanita tercantik didunia 📸
+</h2>
+
+<div class="gallery">
+    <img src="assets/foto1.jpeg" alt="">
+    <img src="assets/foto2.jpeg" alt="">
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
